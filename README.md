@@ -1,12 +1,12 @@
 # Caleb Kiragu
 
-Product engineer. Nairobi · remote worldwide.
+**Head of Data at [Autrans](https://autrans.online)** · Nairobi, Kenya.
 
-**Open to work** — full-time, contract, and part-time. AI, data, infrastructure, and financial systems.
+I lead data at Autrans, a transcription platform for African languages and multilingual conversations across meetings, calls and voice notes.
 
 I build software end-to-end: product architecture, APIs, data pipelines, and the operational layer that keeps it running.
 
-[kiragu.cc](https://kiragu.cc) · [kiragu@datayetu.com](mailto:kiragu@datayetu.com)
+[kiragu.cc](https://kiragu.cc)
 
 ---
 
@@ -30,4 +30,4 @@ Interested in AI systems, data infrastructure, developer tools, and products for
 
 ---
 
-[kiragu.cc](https://kiragu.cc) · [hire](https://kiragu.cc/hire/) · [@kiraguxx](https://x.com/kiraguxx)
+[kiragu.cc](https://kiragu.cc) · [@kiraguxx](https://x.com/kiraguxx)
